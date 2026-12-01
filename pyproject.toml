@@ -50,7 +50,7 @@ anyio = "<5"
 typer = {extras=["all"], version = "<1"}
 # Python client for Sentry (https://sentry.io)
 # https://pypi.org/project/sentry-sdk/
-sentry-sdk = {version = "<3", optional = true}
+sentry-sdk = {version = "<4", optional = true}
 
 [tool.poetry.extras]
 all = ["sentry-sdk"]
